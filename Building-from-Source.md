@@ -1,5 +1,5 @@
 You only need this if you want to compile HaulNX yourself — most people should
-just grab `HaulNX.nro` from the
+just grab `HaulNX-Lite.nro` from the
 [latest release](https://github.com/digdat0/HaulNX-lite/releases/latest).
 
 HaulNX is a **graphical app** built on the
@@ -26,7 +26,7 @@ submodule and built automatically.
 ```sh
 git clone --recursive https://github.com/digdat0/HaulNX-lite
 cd HaulNX
-make            # builds the Plutonium lib (submodule), then HaulNX.nro
+make            # builds the Plutonium lib (submodule), then HaulNX-Lite.nro
 make clean
 ```
 
@@ -37,7 +37,7 @@ Windows, build inside the devkitPro MSYS2 shell:
 /c/devkitPro/msys2/usr/bin/bash.exe -lc "cd /c/path/to/HaulNX && make"
 ```
 
-Output is **`HaulNX.nro`**. The version lives in `VERSION` (the single source of
+Output is **`HaulNX-Lite.nro`**. The version lives in `VERSION` (the single source of
 truth) and is baked into the build and `include/version.h` automatically. To
 publish a release, `sh release.sh` tags a GitHub release with that version,
 attaches the `.nro`, and uses the matching `CHANGELOG.md` section as the notes.

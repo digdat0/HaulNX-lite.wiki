@@ -1,4 +1,4 @@
-Everything HaulNX stores lives under **`sdmc:/switch/HaulNX/`**. You never have to
+Everything HaulNX stores lives under **`sdmc:/switch/haulnx-lite/`**. You never have to
 touch these by hand — the app writes them for you, and the
 [App Utility](Reference-App-Utility) is the comfortable way to build a collection
 on a PC. This page is for when you *do* want to edit them directly.
@@ -66,16 +66,16 @@ credentials**.
 
 | Path | Purpose |
 |------|---------|
-| `sdmc:/switch/HaulNX/dl_sources.json` | console groups + repos + supported list |
-| `sdmc:/switch/HaulNX/credentials.json` | archive.org S3 keys (optional) |
-| `sdmc:/switch/HaulNX/prefs.json` | settings (theme, language, pins, download limit, …) |
-| `sdmc:/switch/HaulNX/queue.json` | saved download queue |
-| `sdmc:/switch/HaulNX/cache/<id>.json` | cached metadata |
-| `sdmc:/switch/HaulNX/downloads/` | temporary `.part` files |
-| `sdmc:/switch/HaulNX/downloads.log` | download history (text) |
-| `sdmc:/switch/HaulNX/downloads.jsonl` | download history (structured, powers re-download from the log) |
-| `sdmc:/switch/HaulNX/lang/<code>.json` | optional language overrides (built-in translations ship in the app) |
-| `sdmc:/switch/HaulNX/debug.log` | network/extraction diagnostics (viewable + clearable in Settings → View logs) |
+| `sdmc:/switch/haulnx-lite/dl_sources.json` | console groups + repos + supported list |
+| `sdmc:/switch/haulnx-lite/credentials.json` | archive.org S3 keys (optional) |
+| `sdmc:/switch/haulnx-lite/prefs.json` | settings (theme, language, pins, download limit, …) |
+| `sdmc:/switch/haulnx-lite/queue.json` | saved download queue |
+| `sdmc:/switch/haulnx-lite/cache/<id>.json` | cached metadata |
+| `sdmc:/switch/haulnx-lite/downloads/` | temporary `.part` files |
+| `sdmc:/switch/haulnx-lite/downloads.log` | download history (text) |
+| `sdmc:/switch/haulnx-lite/downloads.jsonl` | download history (structured, powers re-download from the log) |
+| `sdmc:/switch/haulnx-lite/lang/<code>.json` | optional language overrides (built-in translations ship in the app) |
+| `sdmc:/switch/haulnx-lite/debug.log` | network/extraction diagnostics (viewable + clearable in Settings → View logs) |
 | `sdmc:/roms/<console>/` | default ROM destination (or your custom override) |
 
 Every log has a size ceiling. Once one is reached the file is moved aside as

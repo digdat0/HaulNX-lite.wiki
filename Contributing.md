@@ -18,7 +18,7 @@ must be re-run afterwards (it regenerates the strings baked into the binary).
 ### Try a translation without rebuilding
 
 You can override any language locally: copy the file to
-`sdmc:/switch/HaulNX/lang/<code>.json` and edit it — the SD copy takes priority
+`sdmc:/switch/haulnx-lite/lang/<code>.json` and edit it — the SD copy takes priority
 over the bundled one. Handy for checking your wording on the console before
 sending a PR.
 
