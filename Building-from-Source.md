@@ -24,7 +24,7 @@ submodule and built automatically.
 ## Build
 
 ```sh
-git clone --recursive https://github.com/digdat0/HaulNX
+git clone --recursive https://github.com/digdat0/HaulNX-lite
 cd HaulNX
 make            # builds the Plutonium lib (submodule), then HaulNX.nro
 make clean

@@ -6,7 +6,7 @@ HaulNX is a homebrew ROM downloader for the Nintendo Switch: it pulls collection
 
 - [Latest release](https://github.com/digdat0/HaulNX-lite/releases/latest) — grab `HaulNX.nro` and the App Utility.
 - [Report an issue](https://github.com/digdat0/HaulNX-lite/issues)
-- Installing and updating HaulNX itself is covered in the [README](https://github.com/digdat0/HaulNX#readme).
+- Installing and updating HaulNX itself is covered in the [README](https://github.com/digdat0/HaulNX-lite#readme).
 
 > **Best effort:** these guides are community-maintained and may lag behind emulator updates. Each emulator's own website is the authoritative source for setup — consult it if anything here doesn't match what you see.
 
