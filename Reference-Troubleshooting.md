@@ -75,4 +75,4 @@ If you want to keep the old copy, move or rename it before downloading the new o
 ## Still stuck
 
 - Each emulator's own site (linked at the top of its page) is authoritative for its quirks.
-- For HaulNX itself, [open an issue](https://github.com/digdat0/HaulNX/issues) with what you downloaded, where it landed, and which emulator you pointed at it.
+- For HaulNX itself, [open an issue](https://github.com/digdat0/HaulNX-lite/issues) with what you downloaded, where it landed, and which emulator you pointed at it.

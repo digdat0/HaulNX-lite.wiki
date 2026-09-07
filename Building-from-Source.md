@@ -1,6 +1,6 @@
 You only need this if you want to compile HaulNX yourself — most people should
 just grab `HaulNX.nro` from the
-[latest release](https://github.com/digdat0/HaulNX/releases/latest).
+[latest release](https://github.com/digdat0/HaulNX-lite/releases/latest).
 
 HaulNX is a **graphical app** built on the
 [Plutonium](https://github.com/XorTroll/Plutonium) UI library (SDL2), with the
